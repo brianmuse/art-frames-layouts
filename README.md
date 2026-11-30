@@ -9,16 +9,7 @@ The layouts:
 - `photos`: photos from a Google Photos shared album.
 - `weather`: just the weather over the artwork. Today first, then the week.
 
-<table>
-  <tr>
-    <td width="50%"><img src="docs/images/tv-morning.webp" alt="The morning layout on a Frame TV: the weather and the day's events grouped by calendar, over Monet's Water Lilies"><br><code>morning</code></td>
-    <td width="50%"><img src="docs/images/tv-weather.webp" alt="The weather layout on a Frame TV: Boston now, the hours ahead and the next seven days, over Church's Twilight in the Wilderness"><br><code>weather</code></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="docs/images/tv-news.webp" alt="The news layout on a Frame TV: the weather and seven made-up headlines over a Turner painting"><br><code>news</code></td>
-    <td width="50%"><img src="docs/images/tv-photos.webp" alt="The photos layout on a Frame TV: a public-domain photograph of a tree in a wide valley"><br><code>photos</code></td>
-  </tr>
-</table>
+![Four layouts, each on a Frame TV in a walnut frame. Morning dashboard, 6 to 9 AM: your calendars and the weather. Weather, 11 AM to 1 PM: today first, then the week. Photos, 1 to 4 PM: a photo and its date. News and weather, 5 to 8 PM: headlines and the forecast.](docs/images/layouts.webp)
 
 These are real 4K renders with made-up sample data. The art is in the public domain; see [image credits](docs/images/CREDITS.md). To see the layouts on a schedule in a room, visit the [Art Frames website](https://brianmuse.github.io/art-frames/).
 
