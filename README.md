@@ -1,6 +1,6 @@
 # Art Frames layouts
 
-Premade layouts for [Art Frames](https://github.com/brianmuse/art-frames). Art Frames shows art and live content on a Samsung The Frame TV. Each layout here renders one HTML page that Art Frames turns into a TV image. This repository is separate from the Art Frames host.
+Premade layouts for [Art Frames](https://github.com/brianmuse/art-frames) ([website](https://brianmuse.github.io/art-frames/)). Art Frames shows art and live content on a Samsung The Frame TV. Each layout here renders one HTML page that Art Frames turns into a TV image. This repository is separate from the Art Frames host.
 
 The layouts:
 
@@ -8,6 +8,19 @@ The layouts:
 - `news`: date, weather and top headlines over the artwork.
 - `photos`: photos from a Google Photos shared album.
 - `weather`: just the weather over the artwork. Today first, then the week.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/tv-morning.webp" alt="The morning layout on a Frame TV: the weather and the day's events grouped by calendar, over Monet's Water Lilies"><br><code>morning</code></td>
+    <td width="50%"><img src="docs/images/tv-weather.webp" alt="The weather layout on a Frame TV: Boston now, the hours ahead and the next seven days, over Church's Twilight in the Wilderness"><br><code>weather</code></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/images/tv-news.webp" alt="The news layout on a Frame TV: the weather and seven made-up headlines over a Turner painting"><br><code>news</code></td>
+    <td width="50%"><img src="docs/images/tv-photos.webp" alt="The photos layout on a Frame TV: a public-domain photograph of a tree in a wide valley"><br><code>photos</code></td>
+  </tr>
+</table>
+
+These are real 4K renders with made-up sample data. The art is in the public domain; see [image credits](docs/images/CREDITS.md). To see the layouts on a schedule in a room, visit the [Art Frames website](https://brianmuse.github.io/art-frames/).
 
 ## Quick start
 
